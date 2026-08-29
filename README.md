@@ -1,4 +1,8 @@
-# APIs Guide
+<p align="center">
+  <img src="frontend/assets/img/logo.png" alt="APIs Guide" width="140" />
+</p>
+
+<h1 align="center">APIs Guide</h1>
 
 APIs Guide is a study project about the four common ways an API moves data between a client and a server:
 REST, GraphQL, Webhooks and WebSockets. It exists to make the differences concrete. Instead of reading a
@@ -48,7 +52,7 @@ an API, split by client, and every option has an example you can run to see its 
 
 ```bash
 cd backend
-python -m venv myen
+python -m venv myenv
 .\myenv\Scripts\activate
 pip install -r requirements.txt
 python main.py
