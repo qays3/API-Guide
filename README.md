@@ -48,6 +48,8 @@ an API, split by client, and every option has an example you can run to see its 
 
 ```bash
 cd backend
+python -m venv myen
+.\myenv\Scripts\activate
 pip install -r requirements.txt
 python main.py
 ```
