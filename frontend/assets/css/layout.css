@@ -1,0 +1,163 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--ink_800);
+  border-bottom: 1px solid var(--line_soft);
+  box-shadow: 0 8px 24px var(--shadow_soft);
+}
+
+.topbar_inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0.85rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.brand_mark {
+  width: 34px;
+  height: 34px;
+  border-radius: 9px;
+  object-fit: cover;
+  background: var(--ink_600);
+  border: 1px solid var(--line_hard);
+}
+
+.brand_name {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+  color: var(--text_high);
+}
+
+.brand_tag {
+  display: block;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text_low);
+}
+
+.mainnav {
+  display: flex;
+  gap: 0.35rem;
+  margin-left: auto;
+  flex-wrap: wrap;
+}
+
+.navlink {
+  padding: 0.4rem 0.8rem;
+  border-radius: 999px;
+  font-size: 0.9rem;
+  color: var(--text_mid);
+  border: 1px solid transparent;
+}
+
+.navlink:hover {
+  color: var(--text_high);
+  background: var(--ink_700);
+}
+
+.navlink.is_active {
+  color: var(--text_high);
+  background: var(--accent_soft);
+  border-color: var(--line_hard);
+}
+
+.page {
+  flex: 1;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 2.4rem 1.25rem 4rem;
+}
+
+.grid_two {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1rem;
+}
+
+.grid_cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.1rem;
+}
+
+.section {
+  margin-top: 2.6rem;
+}
+
+.section_head {
+  display: flex;
+  align-items: baseline;
+  gap: 0.8rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--line_soft);
+  padding-bottom: 0.5rem;
+}
+
+.section_index {
+  font-family: ui-monospace, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--text_low);
+  text-transform: uppercase;
+}
+
+.footer {
+  border-top: 1px solid var(--line_soft);
+  background: var(--ink_800);
+}
+
+.footer_inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 1.4rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+  font-size: 0.85rem;
+  color: var(--text_low);
+}
+
+@media (max-width: 640px) {
+  .topbar_inner {
+    gap: 0.8rem;
+  }
+
+  .mainnav {
+    width: 100%;
+    margin-left: 0;
+  }
+}
+
+.footer_credit {
+  color: var(--text_low);
+}
+
+.footer_link {
+  color: var(--accent);
+  border-bottom: 1px solid var(--line_hard);
+}
+
+.footer_link:hover {
+  color: var(--focus_ring);
+  border-bottom-color: var(--accent);
+}

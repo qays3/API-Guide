@@ -1,0 +1,88 @@
+.skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--skeleton_base);
+  border-radius: 8px;
+}
+
+.skeleton::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  transform: translateX(-100%);
+  background: linear-gradient(
+    90deg,
+    var(--skeleton_base) 0%,
+    var(--skeleton_glow) 50%,
+    var(--skeleton_base) 100%
+  );
+  animation: sweep 1250ms infinite;
+}
+
+@keyframes sweep {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+.skeleton_line {
+  height: 0.85rem;
+  margin-bottom: 0.6rem;
+}
+
+.skeleton_line.w90 {
+  width: 90%;
+}
+
+.skeleton_line.w70 {
+  width: 70%;
+}
+
+.skeleton_line.w50 {
+  width: 50%;
+}
+
+.skeleton_line.w30 {
+  width: 30%;
+}
+
+.skeleton_title {
+  height: 1.6rem;
+  width: 45%;
+  margin-bottom: 1rem;
+}
+
+.skeleton_block {
+  height: 170px;
+  margin-bottom: 1rem;
+}
+
+.skeleton_chip {
+  height: 1.5rem;
+  width: 5.5rem;
+  border-radius: 999px;
+}
+
+.skeleton_card {
+  background: var(--ink_800);
+  border: 1px solid var(--line_soft);
+  border-radius: 14px;
+  padding: 1.25rem;
+}
+
+.skeleton_block.tall {
+  height: 260px;
+}
+
+.skeleton_row {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 0.9rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton::after {
+    animation: none;
+    opacity: 0.35;
+  }
+}

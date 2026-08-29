@@ -1,0 +1,160 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Inter", "Segoe UI", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  background: var(--ink_900);
+  color: var(--text_high);
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--selection);
+  color: var(--text_high);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0 0 0.6rem;
+  font-family: ui-monospace, "SFMono Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: clamp(1.9rem, 4vw, 2.9rem);
+}
+
+h2 {
+  font-size: clamp(1.25rem, 2.4vw, 1.6rem);
+}
+
+h3 {
+  font-size: 1.05rem;
+}
+
+p {
+  margin: 0 0 1rem;
+  color: var(--text_mid);
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--focus_ring);
+}
+
+ul,
+ol {
+  margin: 0 0 1rem;
+  padding-left: 1.15rem;
+  color: var(--text_mid);
+}
+
+li {
+  margin-bottom: 0.35rem;
+}
+
+code,
+pre,
+kbd {
+  font-family: ui-monospace, "SFMono Regular", "Cascadia Mono", Menlo, Consolas, monospace;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+  cursor: pointer;
+  border: 0;
+  background: none;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus_ring);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scrollbar-width: thin;
+  scrollbar-color: var(--scroll_thumb) var(--scroll_track);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scroll_track);
+  border-left: 1px solid var(--line_soft);
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(var(--scroll_thumb), var(--accent));
+  border: 3px solid var(--scroll_track);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(var(--scroll_thumb_hover), var(--signal));
+}
+
+::-webkit-scrollbar-thumb:active {
+  background: var(--accent);
+}
+
+::-webkit-scrollbar-corner {
+  background: var(--scroll_track);
+}
+
+.scroll_progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 40;
+  height: 3px;
+  width: 0;
+  background: linear-gradient(90deg, var(--accent), var(--signal));
+  box-shadow: 0 0 12px var(--accent);
+  transition: width 90ms linear;
+  pointer-events: none;
+}
